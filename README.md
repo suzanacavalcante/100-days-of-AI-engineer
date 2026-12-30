@@ -2,6 +2,25 @@
 
 Desafio pessoal de 100 dias para estudar e praticar Engenharia de IA moderna, com cerca de 2 horas por dia: 1 hora de curso e 1 hora de prática.
 
+## Sobre mim
+
+Sou Data Engineer, formada em Engenharia de Software e pós-graduanda em Arquitetura de Software.
+
+- **Dados:** Python (avançado), SQL, Databricks e Spark
+- **Arquitetura:** desenvolvimento, manutenção, documentação e análise de trade-offs
+- **Cloud e DevOps:** Docker, Kubernetes e Terraform
+- **Certificações:** 3x Azure e 2x Databricks, estudando para AWS
+
+## Objetivos
+
+Quero trabalhar com Engenharia ou Arquitetura de IA, tanto no desenvolvimento quanto na manutenção de sistemas.
+
+Ao final dos 100 dias, quero:
+
+- Projetar sistemas de IA e justificar as decisões e os trade-offs
+- Construir agentes com LangGraph, com guardrails, avaliação e observabilidade
+- Ter um assistente de estudos com RAG e MCP em produção, como parte do meu portfólio
+
 ## Cursos
 
 Todos de Aritra Basak, na Udemy:
@@ -31,7 +50,7 @@ O plano é organizado por temas e pode mudar conforme o andamento dos cursos.
 
 ### Fase 1: AI System Design
 
-- [ ] Dia 1: Preparar o repositório e escrever os objetivos
+- [x] Dia 1: [Preparar o repositório e escrever os objetivos](dia-001/README.md)
 - [ ] Dia 2: Fundamentos de system design: requisitos, latência, throughput, custo
 - [ ] Dia 3: Escalabilidade, confiabilidade e estimativas de capacidade
 - [ ] Dia 4: Componentes: API, banco, cache (Redis), filas
