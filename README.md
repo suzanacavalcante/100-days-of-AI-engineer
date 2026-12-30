@@ -44,7 +44,7 @@ Um **assistente de estudos** que responde perguntas sobre as minhas próprias an
 | 3 | Full Stack AI Engineering | 46–95 | Assistente com RAG, MCP e API |
 | 4 | Fechamento | 96–100 | Deploy, demonstração e retrospectiva |
 
-O plano é organizado por temas e pode mudar conforme o andamento dos cursos.
+O plano é organizado por temas e pode mudar conforme o andamento dos cursos. Na fase 3, temas que já domino (Python, SQL e engenharia de dados) viram revisão rápida e dão lugar a AWS, avaliação, infraestrutura e segurança.
 
 ## Plano diário
 
@@ -101,19 +101,19 @@ O plano é organizado por temas e pode mudar conforme o andamento dos cursos.
 
 ### Fase 3: Full Stack AI Engineering
 
-#### Base de dados e Python
+#### Fundamentos, AWS e avaliação
 
 - [ ] Dia 46: Matemática para ML: vetores e matrizes
 - [ ] Dia 47: Matemática para ML: derivadas e gradiente descendente
 - [ ] Dia 48: Estatística descritiva e probabilidade
 - [ ] Dia 49: Inferência estatística e testes de hipótese
-- [ ] Dia 50: Python para IA: estruturas, funções, classes
-- [ ] Dia 51: Python para IA: tipagem, async, testes
+- [ ] Dia 50: IA na AWS: Amazon Bedrock, modelos e APIs
+- [ ] Dia 51: IA na AWS: RAG e agentes com Bedrock
 - [ ] Dia 52: Visualização de dados
 - [ ] Dia 53: Análise exploratória de um dataset público
 - [ ] Dia 54: Feature engineering
-- [ ] Dia 55: SQL: consultas, joins, agregações
-- [ ] Dia 56: SQL: window functions
+- [ ] Dia 55: Avaliação de LLMs: datasets, métricas e juiz LLM
+- [ ] Dia 56: Avaliação de agentes: trajetória, uso de tools e regressão
 
 #### Machine learning
 
@@ -125,14 +125,14 @@ O plano é organizado por temas e pode mudar conforme o andamento dos cursos.
 - [ ] Dia 62: Redução de dimensionalidade
 - [ ] Dia 63: **Entrega:** projeto de ML do dado bruto ao modelo avaliado
 
-#### Produção e engenharia de dados
+#### Produção, infraestrutura e segurança
 
 - [ ] Dia 64: FastAPI: servir o modelo
-- [ ] Dia 65: Docker: conteinerizar a API
+- [ ] Dia 65: Docker e Kubernetes: deploy da API
 - [ ] Dia 66: Testes, logs e deploy da API
-- [ ] Dia 67: Engenharia de dados: ingestão e ETL
-- [ ] Dia 68: Azure Databricks: ambiente e primeiro notebook
-- [ ] Dia 69: Azure Databricks: pipeline de dados
+- [ ] Dia 67: Terraform: infraestrutura do assistente
+- [ ] Dia 68: RAG no Databricks
+- [ ] Dia 69: Segurança de aplicações com LLM: prompt injection e vazamento de dados
 - [ ] Dia 70: Revisão: pipeline, modelo e API juntos
 
 #### Deep learning e transformers
