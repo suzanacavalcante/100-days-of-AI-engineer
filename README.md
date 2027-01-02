@@ -51,7 +51,7 @@ O plano é organizado por temas e pode mudar conforme o andamento dos cursos. Na
 ### Fase 1: AI System Design
 
 - [x] Dia 1: [Preparar o repositório e escrever os objetivos](dia-001/README.md)
-- [ ] Dia 2: Fundamentos de system design: requisitos, latência, throughput, custo
+- [x] Dia 2: [Fundamentos de system design: requisitos, latência, throughput, custo](dia-002/README.md)
 - [ ] Dia 3: Escalabilidade, confiabilidade e estimativas de capacidade
 - [ ] Dia 4: Componentes: API, banco, cache (Redis), filas
 - [ ] Dia 5: Arquitetura orientada a eventos (Kafka) e um fluxo assíncrono
